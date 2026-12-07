@@ -92,6 +92,11 @@ still of the same framing (`public/assets/team/<id>.jpg`, portrait 4:5),
 shown on mobile as a link to `splat`. Stills are on a white background to match the live tour, and `.founder-media` uses `--paper` (white) so the card blends with the embed while it loads. If the still is missing, the card
 shows the person's initials.
 
+Founder contact cards live at `public/hannes.vcf` and `public/nik.vcf`
+(vCard 3.0, photo embedded as base64), served at `/hannes.vcf` and
+`/nik.vcf`. The phone-wallpaper QR codes link to them, so edit contact
+details in place and keep the filenames — see `FEATURE-REGISTRY.md`.
+
 `LOCATIONS` entries are `{ id, label, name, place, url, body }` and are
 rendered as the "Where to find us" columns.
 
