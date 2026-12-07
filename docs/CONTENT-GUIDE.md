@@ -96,6 +96,9 @@ Founder contact cards live at `public/hannes.vcf` and `public/nik.vcf`
 (vCard 3.0, photo embedded as base64), served at `/hannes.vcf` and
 `/nik.vcf`. The phone-wallpaper QR codes link to them, so edit contact
 details in place and keep the filenames — see `FEATURE-REGISTRY.md`.
+iOS only imports the photo if every line is folded to ≤75 octets
+(RFC 2426: continuation lines start with a space) and the photo is small
+(~300 px), so keep both when regenerating a card (PR #26).
 
 `LOCATIONS` entries are `{ id, label, name, place, url, body }` and are
 rendered as the "Where to find us" columns.
