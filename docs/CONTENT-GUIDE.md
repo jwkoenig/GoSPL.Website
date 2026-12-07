@@ -92,9 +92,9 @@ still of the same framing (`public/assets/team/<id>.jpg`, portrait 4:5),
 shown on mobile as a link to `splat`. Stills are on a white background to match the live tour, and `.founder-media` uses `--paper` (white) so the card blends with the embed while it loads. If the still is missing, the card
 shows the person's initials.
 
-Founder contact cards live at `public/hannes.vcf` and `public/nik.vcf`
-(vCard 3.0, photo embedded as base64), served at `/hannes.vcf` and
-`/nik.vcf`. The phone-wallpaper QR codes link to them, so edit contact
+Contact cards live at `public/hannes.vcf`, `public/nik.vcf` and
+`public/ivan.vcf` (vCard 3.0, photo embedded as base64), served at
+`/hannes.vcf`, `/nik.vcf` and `/ivan.vcf` (Ivan's added in PR #27). The phone-wallpaper QR codes link to them, so edit contact
 details in place and keep the filenames — see `FEATURE-REGISTRY.md`.
 iOS only imports the photo if every line is folded to ≤75 octets
 (RFC 2426: continuation lines start with a space) and the photo is small
